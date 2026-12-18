@@ -1,0 +1,11 @@
+﻿.vs/
+bin/
+obj/
+*.exe
+*.dll
+*.bin
+*.pdb
+*.user
+*.suo
+packages/
+*.slnx
